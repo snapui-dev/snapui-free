@@ -1,0 +1,460 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "snapui-free",
+  "homepage": "https://github.com/snapui-dev/snapui-free",
+  "items": [
+    {
+      "name": "agent-trace",
+      "type": "registry:block",
+      "title": "Agent Reasoning Trace",
+      "description": "Live tool-call timeline with expandable reasoning, status chips, and replay.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/agent-trace/agent-trace.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/agent-trace.tsx"
+        }
+      ],
+      "categories": [
+        "AI & Agent UI"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "chat-composer",
+      "type": "registry:block",
+      "title": "Streaming Chat Composer",
+      "description": "Composer with model pills, context chips, slash commands, and a streaming reply.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/chat-composer/chat-composer.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/chat-composer.tsx"
+        }
+      ],
+      "categories": [
+        "AI & Agent UI"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "roi-calculator",
+      "type": "registry:block",
+      "title": "ROI & Seat Pricing Calculator",
+      "description": "Seat slider, annual/monthly billing, and currency toggle with live totals.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/roi-calculator/roi-calculator.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/roi-calculator.tsx"
+        }
+      ],
+      "categories": [
+        "SaaS Conversion & Revenue"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "kpi-bento",
+      "type": "registry:block",
+      "title": "KPI & Revenue Sparkline Grid",
+      "description": "Bento of revenue, conversion, and retention with interactive sparklines.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/kpi-bento/kpi-bento.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/kpi-bento.tsx"
+        }
+      ],
+      "categories": [
+        "SaaS Conversion & Revenue"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "command-palette",
+      "type": "registry:block",
+      "title": "Command Palette",
+      "description": "Keyboard-first \u2318K palette with fuzzy search and nested actions.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/command-palette/command-palette.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/command-palette.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "changelog-timeline",
+      "type": "registry:block",
+      "title": "Changelog Timeline",
+      "description": "Versioned release timeline with filters for features, fixes, and breaking changes.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/changelog-timeline/changelog-timeline.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/changelog-timeline.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "grain-gradient-backdrop",
+      "type": "registry:block",
+      "title": "Grain Gradient Backdrop",
+      "description": "Film-grain gradient wash with color, speed, and intensity controls.",
+      "dependencies": [
+        "@paper-design/shaders-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/grain-gradient-backdrop/grain-gradient-backdrop.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/grain-gradient-backdrop.tsx"
+        }
+      ],
+      "categories": [
+        "Shaders & 3D"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "border-trail-card",
+      "type": "registry:block",
+      "title": "Border Trail Card",
+      "description": "Pricing card with a luminous trail that travels the border on hover.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/border-trail-card/border-trail-card.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/border-trail-card.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "text-scramble-reveal",
+      "type": "registry:block",
+      "title": "Text Scramble Reveal",
+      "description": "Headline that resolves from glyph noise, with replay and hover scramble.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/text-scramble-reveal/text-scramble-reveal.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/text-scramble-reveal.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "magnetic-cta",
+      "type": "registry:block",
+      "title": "Magnetic CTA",
+      "description": "Call-to-action that leans toward the pointer and springs back on leave.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/magnetic-cta/magnetic-cta.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/magnetic-cta.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "text-morph",
+      "type": "registry:block",
+      "title": "Text Morph",
+      "description": "Headline that morphs shared letters between install, preview, tune, and ship.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/text-morph/text-morph.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/text-morph.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "tilt-card",
+      "type": "registry:block",
+      "title": "Tilt Card",
+      "description": "Pointer-tracked 3D card with a moving glare and a selectable plan chip.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/tilt-card/tilt-card.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/tilt-card.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "shimmer-cta",
+      "type": "registry:block",
+      "title": "Shimmer CTA",
+      "description": "Primary button with a traveling highlight and a checkout toggle.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/shimmer-cta/shimmer-cta.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/shimmer-cta.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "animated-background-tabs",
+      "type": "registry:block",
+      "title": "Animated Background Tabs",
+      "description": "Tabs with a sliding highlight and copy that follows the selection.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/animated-background-tabs/animated-background-tabs.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/animated-background-tabs.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "stats-band",
+      "type": "registry:block",
+      "title": "Stats Band",
+      "description": "Four product stats in a compact conversion band.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/stats-band/stats-band.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/stats-band.tsx"
+        }
+      ],
+      "categories": [
+        "SaaS Conversion & Revenue"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "before-after-slider",
+      "type": "registry:block",
+      "title": "Before After Slider",
+      "description": "Drag slider comparing a flat surface with a lit product canvas.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/before-after-slider/before-after-slider.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/before-after-slider.tsx"
+        }
+      ],
+      "categories": [
+        "SaaS Conversion & Revenue"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "floating-pill-navbar",
+      "type": "registry:block",
+      "title": "Floating Pill Navbar",
+      "description": "Floating pill navigation with a sliding active highlight.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/floating-pill-navbar/floating-pill-navbar.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/floating-pill-navbar.tsx"
+        }
+      ],
+      "categories": [
+        "SaaS Conversion & Revenue"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "slide-to-confirm",
+      "type": "registry:block",
+      "title": "Slide To Confirm",
+      "description": "Drag the thumb across the track to confirm an unlock.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/slide-to-confirm/slide-to-confirm.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/slide-to-confirm.tsx"
+        }
+      ],
+      "categories": [
+        "Motion & Command Interfaces"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    },
+    {
+      "name": "faq-accordion-section",
+      "type": "registry:block",
+      "title": "FAQ Accordion Section",
+      "description": "Accordion FAQ that keeps one answer open at a time.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/faq-accordion-section/faq-accordion-section.tsx",
+          "type": "registry:component",
+          "target": "@components/snapui/faq-accordion-section.tsx"
+        }
+      ],
+      "categories": [
+        "SaaS Conversion & Revenue"
+      ],
+      "meta": {
+        "tier": "free",
+        "access": "public"
+      }
+    }
+  ]
+}
